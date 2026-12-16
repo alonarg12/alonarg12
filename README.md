@@ -29,6 +29,29 @@ Cloud Native technologies and infrastructure automation.
 
 ## Featured Projects
 
+### 🔗 [API Integration Labs](https://github.com/alonarg12/api-integration-labs)
+
+Hands-on enterprise integration and API Gateway troubleshooting
+labs using containerized microservices.
+
+- REST API development with FastAPI
+- API idempotency and concurrent request handling
+- NGINX reverse proxy configuration
+- HTTP 504 Gateway Timeout investigation
+- Static vs. dynamic DNS resolution
+- Root Cause Analysis (RCA)
+- Automated regression testing
+
+| Metric | Result |
+|---|---|
+| Completed Labs | 4 |
+| Documented RCA Cases | 2 |
+| Post-recovery Regression Tests (LAB-004) | 16/16 Passed |
+| Dynamic DNS Recovery | Automatic |
+
+**Technologies:** Python, FastAPI, Docker, NGINX, PowerShell.
+
+
 ### 🐧 [Linux Troubleshooting Labs](https://github.com/alonarg12/linux-troubleshooting-labs)
 
 Investigation and remediation of a simulated PHP-FPM outage
