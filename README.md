@@ -1,22 +1,78 @@
-Alonso Arguedas Miranda
-Delivery Consultant, Integration · IBM Expert Labs
-Costa Rica · LinkedIn
+# Alonso Arguedas Miranda
 
-I help teams trace failures across API gateways, messaging systems and backend services. In more than 12 years in IT, including my move from IBM DataPower and API Connect support into consulting, I’ve learned to start with one question. Which part of the request still works?
+**Delivery Consultant – Integration | IBM Expert Labs**
 
-My work spans IBM DataPower, API Connect, IBM MQ and OpenShift. I use logs, packet captures and configuration reviews to explain what failed and how to verify a fix.
-Selected personal projects
-Web Health Checker · Python
-A command-line tool that checks one URL or a list, reports HTTP status and time to response headers, and exports results to CSV. It keeps going when a URL fails. Five automated tests run through GitHub Actions using simulated network responses.
-Why static pages returned 200 while PHP returned 503 · Linux
-In my home lab, Apache still served static files and MariaDB answered queries. Kernel and systemd logs showed that PHP-FPM had hit its 512 MiB memory limit. I reduced the worker cap from 50 to 5 and repeated the workload with 10 concurrent requests.
-20 requests per run	Before	After
-Failed requests	19	0
-Elapsed time	5.28 s	25.55 s
+🇨🇷 Costa Rica · [LinkedIn](https://www.linkedin.com/in/alonso-arguedas-miranda-1a081285/)
 
+## About Me
 
-The faster run failed almost immediately. With fewer workers, requests waited their turn and all 20 completed. The right worker count depends on the workload and memory budget.
-Currently studying
-I’m preparing for the Certified Kubernetes Administrator exam in 2027 on my personal PC. My next focus is diagnosing memory limits and failed workloads in Kubernetes.
+I help teams trace failures across API gateways, messaging systems
+and backend services.
 
-Connect with me on LinkedIn to discuss API integration, Linux troubleshooting or automation projects.
+With over 12 years of experience in IT, my professional background
+includes enterprise integration, API management, infrastructure
+troubleshooting and technical consulting.
+
+Currently expanding my expertise in Kubernetes administration,
+Cloud Native technologies and infrastructure automation.
+
+## Technical Expertise
+
+| Domain | Technologies |
+|---|---|
+| Enterprise Integration | IBM DataPower, API Connect, IBM MQ |
+| Containers | Docker, Kubernetes, OpenShift |
+| Operating Systems | Linux, AlmaLinux, Windows |
+| Security | TLS, OAuth 2.0, JWT, LDAP |
+| Automation | Python, Bash, PowerShell |
+| Diagnostics | Wireshark, ApacheBench, systemd |
+
+## Featured Projects
+
+### 🐧 [Linux Troubleshooting Labs](https://github.com/alonarg12/linux-troubleshooting-labs)
+
+Investigation and remediation of a simulated PHP-FPM outage
+caused by memory exhaustion in an AlmaLinux environment.
+
+| Metric | Before | After |
+|---|---:|---:|
+| HTTP Failure Rate | 95% | 0% |
+| Successful Requests | 1/20 | 20/20 |
+| PHP-FPM Worker Limit | 50 | 5 |
+| Memory Budget | 512 MiB | 512 MiB |
+
+**Technologies:** AlmaLinux, Apache, PHP-FPM, MariaDB, Bash.
+
+### 🐍 [Web Health Checker](https://github.com/alonarg12/web-health-checker)
+
+Python command-line utility for monitoring HTTP availability,
+response times and connectivity errors.
+
+- Multiple URL support
+- CSV reporting
+- Automated unit testing
+- GitHub Actions integration
+
+## Currently Learning
+
+- Certified Kubernetes Administrator (CKA) – 2027
+- Kubernetes troubleshooting
+- Infrastructure automation
+- Cloud Native architecture
+- Observability and monitoring
+
+## Certifications & Credentials
+
+- Introduction to Kubernetes (LFS158) – Linux Foundation
+- API-led Integration Practitioner Advanced – IBM
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/alonso-arguedas-miranda-1a081285/)
+
+English | Spanish | Learning Brazilian Portuguese
+
+---
+
+All projects are personal learning initiatives developed
+independently using my own infrastructure.
