@@ -2,7 +2,7 @@
 
 **Delivery Consultant – Integration | IBM Expert Labs**
 
-🇨🇷 Costa Rica · [LinkedIn](https://www.linkedin.com/in/alonso-arguedas-miranda-1a081285/)
+🇨🇷 Costa Rica · [LinkedIn](https://www.linkedin.com/in/alonso-arguedas12/)
 
 ## About Me
 
@@ -91,7 +91,7 @@ response times and connectivity errors.
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/alonso-arguedas-miranda-1a081285/)
+[LinkedIn](https://www.linkedin.com/in/alonso-arguedas12/)
 
 English | Spanish | Learning Brazilian Portuguese
 
